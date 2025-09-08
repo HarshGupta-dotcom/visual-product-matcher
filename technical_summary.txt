@@ -1,0 +1,7 @@
+This web application provides a visual product matching experience entirely within the user's browser, using HTML, Tailwind CSS, and vanilla JavaScript. The core of the matching logic relies on a technique called color histograms.
+
+When the page loads, the application pre-processes every image in its product database. For each image, it calculates a color histogram, which acts as a "digital fingerprint" representing the distribution of colors. This is done once to ensure subsequent searches are fast.
+
+When a user uploads an image, the application generates a histogram for that image in the same manner. It then mathematically compares the user's histogram against the pre-calculated histograms of all products in the database. This comparison yields a similarity score for each product.
+
+Finally, the results are displayed on the screen, sorted from the most to least visually similar, based on these scores. The entire process is handled on the client-side, making the application self-contained and showcasing a straightforward, understandable approach to image similarity without requiring a complex backend or AI model.
